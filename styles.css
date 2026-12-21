@@ -1226,7 +1226,7 @@ em {
 .newsletter-page-copy h2 {
   max-width: none;
   margin-bottom: 1.5rem;
-  font-size: clamp(2.3rem, 4.6vw, 4rem);
+  font-size: clamp(1.9rem, 3.2vw, 3rem);
   white-space: nowrap;
 }
 
