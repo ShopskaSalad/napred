@@ -1219,14 +1219,15 @@ em {
   position: relative;
   z-index: 1;
   display: block;
-  max-width: 64rem;
+  max-width: var(--max);
 }
 
 .newsletter-page-copy h1,
 .newsletter-page-copy h2 {
-  max-width: 42rem;
+  max-width: none;
   margin-bottom: 1.5rem;
-  font-size: clamp(2.4rem, 5vw, 4rem);
+  font-size: clamp(2.3rem, 4.6vw, 4rem);
+  white-space: nowrap;
 }
 
 .newsletter-page-copy p {
@@ -1774,6 +1775,11 @@ em {
 
   .brevo-form-row {
     grid-template-columns: 1fr;
+  }
+
+  .newsletter-page-copy h1,
+  .newsletter-page-copy h2 {
+    white-space: normal;
   }
 
   .roadmap-head,
