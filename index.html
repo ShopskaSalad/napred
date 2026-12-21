@@ -22,7 +22,7 @@
       href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
       rel="stylesheet"
     />
-    <link href="./styles.css" rel="stylesheet" />
+    <link href="./styles.css?v=newsletter-dark-1" rel="stylesheet" />
   </head>
   <body>
     <header class="site-header">
@@ -341,20 +341,36 @@
             </p>
           </div>
 
-          <div class="brevo-frame-card">
+          <div class="brevo-native-card">
             <span class="corner top-left"></span>
             <span class="corner top-right"></span>
             <span class="corner bottom-left"></span>
             <span class="corner bottom-right"></span>
-            <iframe
-              width="540"
-              height="760"
-              src="https://cfc9c975.sibforms.com/v2/serve/MUIFAAwB2JZvt0Ui3Z_uielRIwxa02vHBxtVL4lizVZtL4fcWo2NRPoC99Qtc3KZgP4cxcXfXp99jIf4dM-M8pmCuqfR2GNo8yuhT-Nrmf-i8hamWiN7VMbNo1kHchP3wdyvtaZQDPbEq9EcHLoZx5nhtrRjJRpHB4-NGCEsig8upTl20BTpLnOHerN0LRyfNuSasL-QVGe10QunpQ=="
-              frameborder="0"
-              scrolling="auto"
-              allowfullscreen
-              title="Napred Games newsletter subscription form"
-            ></iframe>
+            <div class="brevo-form-head">
+              <span class="material-symbols-outlined">mark_email_unread</span>
+              <div>
+                <h3>Dispatch Register 01</h3>
+                <p>Major milestones, reveal notes and playable test invites.</p>
+              </div>
+            </div>
+            <form
+              class="brevo-form"
+              method="POST"
+              action="https://cfc9c975.sibforms.com/serve/MUIFAAwB2JZvt0Ui3Z_uielRIwxa02vHBxtVL4lizVZtL4fcWo2NRPoC99Qtc3KZgP4cxcXfXp99jIf4dM-M8pmCuqfR2GNo8yuhT-Nrmf-i8hamWiN7VMbNo1kHchP3wdyvtaZQDPbEq9EcHLoZx5nhtrRjJRpHB4-NGCEsig8upTl20BTpLnOHerN0LRyfNuSasL-QVGe10QunpQ=="
+            >
+              <label for="EMAIL">Email address</label>
+              <div class="brevo-form-row">
+                <input id="EMAIL" name="EMAIL" type="email" autocomplete="email" placeholder="ENTER YOUR EMAIL" required />
+                <button type="submit">
+                  <span>Subscribe</span>
+                  <span class="material-symbols-outlined">arrow_forward</span>
+                </button>
+              </div>
+              <p class="brevo-form-note">No spam, no social noise. You can unsubscribe at any time.</p>
+              <input class="input--hidden" type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" />
+              <input type="hidden" name="locale" value="en" />
+              <input type="hidden" name="html_type" value="simple" />
+            </form>
           </div>
         </div>
       </section>
