@@ -1219,9 +1219,10 @@ em {
   position: relative;
   z-index: 1;
   display: grid;
-  grid-template-columns: minmax(0, 5fr) minmax(20rem, 5fr);
-  align-items: center;
-  gap: clamp(2rem, 6vw, 5rem);
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(2rem, 5vw, 3rem);
+  max-width: 64rem;
 }
 
 .newsletter-page-copy h1,
@@ -1243,8 +1244,8 @@ em {
 .brevo-frame-card {
   position: relative;
   width: 100%;
-  max-width: 38rem;
-  justify-self: center;
+  max-width: 54rem;
+  justify-self: start;
   padding: clamp(1rem, 3vw, 1.5rem);
   border: 1px solid rgb(44 78 126 / 0.6);
   background: var(--surface-subtle);
@@ -1259,7 +1260,7 @@ em {
   display: block;
   width: 100%;
   max-width: 100%;
-  min-height: 305px;
+  min-height: 760px;
   margin: 0 auto;
   border: 0;
   background: #fafafa;
