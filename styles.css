@@ -1224,7 +1224,8 @@ em {
   gap: clamp(2rem, 6vw, 5rem);
 }
 
-.newsletter-page-copy h1 {
+.newsletter-page-copy h1,
+.newsletter-page-copy h2 {
   max-width: 42rem;
   margin-bottom: 1.5rem;
   font-size: clamp(2.4rem, 5vw, 4rem);
