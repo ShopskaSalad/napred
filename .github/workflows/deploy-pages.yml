@@ -35,6 +35,7 @@ jobs:
           cp index.html styles.css script.js dist/
           cp CNAME dist/CNAME
           cp -R assets dist/assets
+          cp -R newsletter dist/newsletter
           touch dist/.nojekyll
 
       - name: Upload Pages artifact
