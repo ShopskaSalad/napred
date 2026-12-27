@@ -22,7 +22,7 @@
       href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
       rel="stylesheet"
     />
-    <link href="./styles.css?v=brevo-double-confirm-1" rel="stylesheet" />
+    <link href="./styles.css?v=brevo-thank-you-1" rel="stylesheet" />
   </head>
   <body>
     <header class="site-header">
@@ -368,7 +368,16 @@
               </div>
               <label for="EMAIL">Email address</label>
               <div class="brevo-form-row">
-                <input id="EMAIL" name="EMAIL" type="email" autocomplete="email" placeholder="ENTER YOUR EMAIL" required />
+                <input
+                  id="EMAIL"
+                  name="EMAIL"
+                  type="email"
+                  autocomplete="email"
+                  placeholder="ENTER YOUR EMAIL"
+                  data-required="true"
+                  aria-describedby="sib-field-d8aafe2e96444a3db2624e04d94f6107-3-help"
+                  required
+                />
                 <button type="submit">
                   <span>Subscribe</span>
                   <span class="material-symbols-outlined">arrow_forward</span>
@@ -425,6 +434,26 @@
         },
       };
       var AUTOHIDE = Boolean(0);
+    </script>
+    <script>
+      const successMessage = document.getElementById("success-message");
+      if (successMessage) {
+        const redirectOnSuccess = () => {
+          const isVisible =
+            successMessage.offsetParent !== null ||
+            window.getComputedStyle(successMessage).display !== "none";
+          if (isVisible) {
+            window.setTimeout(() => {
+              window.location.href = "./thank-you/";
+            }, 700);
+          }
+        };
+
+        new MutationObserver(redirectOnSuccess).observe(successMessage, {
+          attributes: true,
+          attributeFilter: ["class", "style"],
+        });
+      }
     </script>
     <script defer src="https://sibforms.com/forms/end-form/build/main.js"></script>
   </body>
