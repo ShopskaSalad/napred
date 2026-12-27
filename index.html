@@ -22,7 +22,7 @@
       href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
       rel="stylesheet"
     />
-    <link href="./styles.css?v=brevo-thank-you-1" rel="stylesheet" />
+    <link href="./styles.css?v=brevo-thank-you-2" rel="stylesheet" />
   </head>
   <body>
     <header class="site-header">
@@ -436,16 +436,32 @@
       var AUTOHIDE = Boolean(0);
     </script>
     <script>
+      const newsletterForm = document.getElementById("sib-form");
       const successMessage = document.getElementById("success-message");
+
+      const redirectToThankYou = (delay = 700) => {
+        if (window.__napredNewsletterRedirecting) return;
+        window.__napredNewsletterRedirecting = true;
+        window.setTimeout(() => {
+          window.location.href = "./thank-you/";
+        }, delay);
+      };
+
+      if (newsletterForm) {
+        newsletterForm.addEventListener("submit", () => {
+          const honeypot = newsletterForm.querySelector('input[name="email_address_check"]');
+          if (!newsletterForm.checkValidity() || honeypot?.value) return;
+          redirectToThankYou(1800);
+        });
+      }
+
       if (successMessage) {
         const redirectOnSuccess = () => {
           const isVisible =
             successMessage.offsetParent !== null ||
             window.getComputedStyle(successMessage).display !== "none";
           if (isVisible) {
-            window.setTimeout(() => {
-              window.location.href = "./thank-you/";
-            }, 700);
+            redirectToThankYou();
           }
         };
 
