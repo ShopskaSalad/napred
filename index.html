@@ -22,7 +22,8 @@
       href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
       rel="stylesheet"
     />
-    <link href="./styles.css?v=brevo-thank-you-2" rel="stylesheet" />
+    <link rel="stylesheet" href="https://sibforms.com/forms/end-form/build/sib-styles.css" />
+    <link href="./styles.css?v=brevo-official-1" rel="stylesheet" />
   </head>
   <body>
     <header class="site-header">
@@ -353,40 +354,69 @@
                 <p>Major milestones, reveal notes and playable test invites.</p>
               </div>
             </div>
-            <form
-              id="sib-form"
-              class="brevo-form"
-              method="POST"
-              action="https://cfc9c975.sibforms.com/serve/MUIFAAwB2JZvt0Ui3Z_uielRIwxa02vHBxtVL4lizVZtL4fcWo2NRPoC99Qtc3KZgP4cxcXfXp99jIf4dM-M8pmCuqfR2GNo8yuhT-Nrmf-i8hamWiN7VMbNo1kHchP3wdyvtaZQDPbEq9EcHLoZx5nhtrRjJRpHB4-NGCEsig8upTl20BTpLnOHerN0LRyfNuSasL-QVGe10QunpQ=="
-              data-type="subscription"
-            >
+
+            <div id="sib-form-container" class="sib-form-container">
               <div id="error-message" role="alert" aria-atomic="true" class="brevo-message brevo-message-error sib-form-message-panel">
-                Your subscription could not be saved. Please try again.
+                <span class="sib-form-message-panel__inner-text">Your subscription could not be saved. Please try again.</span>
               </div>
               <div id="success-message" role="status" aria-atomic="true" class="brevo-message brevo-message-success sib-form-message-panel">
-                Your subscription has been successful.
+                <span class="sib-form-message-panel__inner-text">Your subscription has been successful.</span>
               </div>
-              <label for="EMAIL">Email address</label>
-              <div class="brevo-form-row">
-                <input
-                  id="EMAIL"
-                  name="EMAIL"
-                  type="email"
-                  autocomplete="email"
-                  placeholder="ENTER YOUR EMAIL"
-                  data-required="true"
-                  aria-describedby="sib-field-d8aafe2e96444a3db2624e04d94f6107-3-help"
-                  required
-                />
-                <button type="submit">
-                  <span>Subscribe</span>
-                  <span class="material-symbols-outlined">arrow_forward</span>
-                </button>
+
+              <div id="sib-container" class="sib-container--large sib-container--vertical">
+                <form
+                  id="sib-form"
+                  class="brevo-form"
+                  method="POST"
+                  action="https://cfc9c975.sibforms.com/serve/MUIFAAwB2JZvt0Ui3Z_uielRIwxa02vHBxtVL4lizVZtL4fcWo2NRPoC99Qtc3KZgP4cxcXfXp99jIf4dM-M8pmCuqfR2GNo8yuhT-Nrmf-i8hamWiN7VMbNo1kHchP3wdyvtaZQDPbEq9EcHLoZx5nhtrRjJRpHB4-NGCEsig8upTl20BTpLnOHerN0LRyfNuSasL-QVGe10QunpQ=="
+                  data-type="subscription"
+                >
+                  <div class="sib-input sib-form-block">
+                    <div class="form__entry entry_block">
+                      <div class="form__label-row">
+                        <label class="entry__label" for="EMAIL" data-required="*">Email address</label>
+                        <div class="brevo-form-row">
+                          <div class="entry__field">
+                            <input
+                              id="EMAIL"
+                              class="input"
+                              name="EMAIL"
+                              type="text"
+                              autocomplete="email"
+                              placeholder="Enter your email"
+                              data-required="true"
+                              aria-describedby="sib-field-d8aafe2e96444a3db2624e04d94f6107-3-help"
+                              required
+                            />
+                          </div>
+                          <button class="sib-form-block__button sib-form-block__button-with-loader" form="sib-form" type="submit">
+                            <svg class="icon clickable__icon progress-indicator__icon sib-hide-loader-icon" viewBox="0 0 512 512" aria-hidden="true" focusable="false">
+                              <path d="M460.116 373.846l-20.823-12.022c-5.541-3.199-7.54-10.159-4.663-15.874 30.137-59.886 28.343-131.652-5.386-189.946-33.641-58.394-94.896-95.833-161.827-99.676C261.028 55.961 256 50.751 256 44.352V20.309c0-6.904 5.808-12.337 12.703-11.982 83.556 4.306 160.163 50.864 202.11 123.677 42.063 72.696 44.079 162.316 6.031 236.832-3.14 6.148-10.75 8.461-16.728 5.01z" />
+                            </svg>
+                            <span>Subscribe</span>
+                            <span class="material-symbols-outlined">arrow_forward</span>
+                          </button>
+                        </div>
+                      </div>
+                      <div id="sib-field-d8aafe2e96444a3db2624e04d94f6107-3-error" class="entry__error entry__error--primary"></div>
+                      <div id="sib-field-d8aafe2e96444a3db2624e04d94f6107-3-help" class="entry__specification">
+                        Subscribe for studio updates. No spam, no social noise.
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="sib-form__declaration">
+                    <p>
+                      We work with Brevo to collect your data and send our communications.
+                      You can unsubscribe at any time.
+                    </p>
+                  </div>
+
+                  <input class="input--hidden" type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" />
+                  <input type="hidden" name="locale" value="en" />
+                </form>
               </div>
-              <p class="brevo-form-note">No spam, no social noise. You can unsubscribe at any time.</p>
-              <input class="input--hidden" type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" />
-              <input type="hidden" name="locale" value="en" />
-            </form>
+            </div>
           </div>
         </div>
       </section>
@@ -436,7 +466,6 @@
       var AUTOHIDE = Boolean(0);
     </script>
     <script>
-      const newsletterForm = document.getElementById("sib-form");
       const successMessage = document.getElementById("success-message");
 
       const redirectToThankYou = (delay = 700) => {
@@ -446,14 +475,6 @@
           window.location.href = "./thank-you/";
         }, delay);
       };
-
-      if (newsletterForm) {
-        newsletterForm.addEventListener("submit", () => {
-          const honeypot = newsletterForm.querySelector('input[name="email_address_check"]');
-          if (!newsletterForm.checkValidity() || honeypot?.value) return;
-          redirectToThankYou(1800);
-        });
-      }
 
       if (successMessage) {
         const redirectOnSuccess = () => {
@@ -467,6 +488,8 @@
 
         new MutationObserver(redirectOnSuccess).observe(successMessage, {
           attributes: true,
+          childList: true,
+          subtree: true,
           attributeFilter: ["class", "style"],
         });
       }
