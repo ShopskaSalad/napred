@@ -1295,6 +1295,27 @@ em {
   gap: 0.8rem;
 }
 
+.brevo-message {
+  display: none;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--surface-border);
+  background: #0a0f17;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.brevo-message-error {
+  border-color: #7f1d1d;
+  color: #fecaca;
+}
+
+.brevo-message-success {
+  border-color: #1f7a4d;
+  color: #bbf7d0;
+}
+
 .brevo-form label {
   color: var(--brand-tint);
   font-family: "JetBrains Mono", monospace;

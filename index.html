@@ -22,7 +22,7 @@
       href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
       rel="stylesheet"
     />
-    <link href="./styles.css?v=email-case-1" rel="stylesheet" />
+    <link href="./styles.css?v=brevo-double-confirm-1" rel="stylesheet" />
   </head>
   <body>
     <header class="site-header">
@@ -354,10 +354,18 @@
               </div>
             </div>
             <form
+              id="sib-form"
               class="brevo-form"
               method="POST"
               action="https://cfc9c975.sibforms.com/serve/MUIFAAwB2JZvt0Ui3Z_uielRIwxa02vHBxtVL4lizVZtL4fcWo2NRPoC99Qtc3KZgP4cxcXfXp99jIf4dM-M8pmCuqfR2GNo8yuhT-Nrmf-i8hamWiN7VMbNo1kHchP3wdyvtaZQDPbEq9EcHLoZx5nhtrRjJRpHB4-NGCEsig8upTl20BTpLnOHerN0LRyfNuSasL-QVGe10QunpQ=="
+              data-type="subscription"
             >
+              <div id="error-message" role="alert" aria-atomic="true" class="brevo-message brevo-message-error sib-form-message-panel">
+                Your subscription could not be saved. Please try again.
+              </div>
+              <div id="success-message" role="status" aria-atomic="true" class="brevo-message brevo-message-success sib-form-message-panel">
+                Your subscription has been successful.
+              </div>
               <label for="EMAIL">Email address</label>
               <div class="brevo-form-row">
                 <input id="EMAIL" name="EMAIL" type="email" autocomplete="email" placeholder="ENTER YOUR EMAIL" required />
@@ -369,7 +377,6 @@
               <p class="brevo-form-note">No spam, no social noise. You can unsubscribe at any time.</p>
               <input class="input--hidden" type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" />
               <input type="hidden" name="locale" value="en" />
-              <input type="hidden" name="html_type" value="simple" />
             </form>
           </div>
         </div>
@@ -399,5 +406,26 @@
     </footer>
 
     <script src="./script.js"></script>
+    <script>
+      window.REQUIRED_CODE_ERROR_MESSAGE = "Please choose a country code";
+      window.LOCALE = "en";
+      window.EMAIL_INVALID_MESSAGE = window.SMS_INVALID_MESSAGE =
+        "The information provided is invalid. Please review the field format and try again.";
+      window.REQUIRED_ERROR_MESSAGE = "This field cannot be left blank. ";
+      window.GENERIC_INVALID_MESSAGE = "The information provided is invalid. Please review the field format and try again.";
+      window.INVALID_NUMBER = "The information provided is invalid. Please review the field format and try again.";
+      window.INVALID_DATE = "Please enter a valid date";
+      window.REQUIRED_MULTISELECT_MESSAGE = "Please select at least 1 option";
+      window.translation = {
+        common: {
+          selectedList: "{quantity} list selected",
+          selectedLists: "{quantity} lists selected",
+          selectedOption: "{quantity} selected",
+          selectedOptions: "{quantity} selected",
+        },
+      };
+      var AUTOHIDE = Boolean(0);
+    </script>
+    <script defer src="https://sibforms.com/forms/end-form/build/main.js"></script>
   </body>
 </html>
