@@ -1321,7 +1321,6 @@ em {
   font-size: 0.78rem;
   letter-spacing: 0.08em;
   outline: none;
-  text-transform: uppercase;
   transition: border-color 160ms ease, box-shadow 160ms ease;
 }
 
